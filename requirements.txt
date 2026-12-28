@@ -1,0 +1,13 @@
+ultralytics==8.4.262
+onnx
+onnxruntime==1.32.0
+pydicom
+pylibjpeg
+pylibjpeg-openjpeg
+pylibjpeg-libjpeg
+scikit-learn
+scipy
+pandas
+matplotlib
+opencv-python-headless
+pycocotools

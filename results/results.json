@@ -1,0 +1,1609 @@
+{
+ "complete": true,
+ "missing_runs": [],
+ "smoke_test": false,
+ "settings": {
+  "img": 640,
+  "epochs": 50,
+  "batch": 16,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "domains": 3,
+  "adv_weight": 0.1,
+  "bootstrap": 2000
+ },
+ "classes": [
+  "Atelectasis",
+  "Calcification",
+  "Cardiomegaly",
+  "Consolidation",
+  "Effusion",
+  "Fibrosis",
+  "Nodule/Mass",
+  "Pleural thickening",
+  "Pneumothorax"
+ ],
+ "data": {
+  "splits": {
+   "train": {
+    "images": 4355,
+    "without_findings": 1452,
+    "boxes": {
+     "Atelectasis": 155,
+     "Calcification": 513,
+     "Cardiomegaly": 1682,
+     "Consolidation": 298,
+     "Effusion": 1230,
+     "Fibrosis": 2360,
+     "Nodule/Mass": 1342,
+     "Pleural thickening": 2890,
+     "Pneumothorax": 94
+    }
+   },
+   "val": {
+    "images": 623,
+    "without_findings": 207,
+    "boxes": {
+     "Atelectasis": 27,
+     "Calcification": 65,
+     "Cardiomegaly": 247,
+     "Consolidation": 43,
+     "Effusion": 190,
+     "Fibrosis": 349,
+     "Nodule/Mass": 130,
+     "Pleural thickening": 394,
+     "Pneumothorax": 12
+    }
+   },
+   "test": {
+    "images": 1244,
+    "without_findings": 415,
+    "boxes": {
+     "Atelectasis": 50,
+     "Calcification": 169,
+     "Cardiomegaly": 469,
+     "Consolidation": 95,
+     "Effusion": 350,
+     "Fibrosis": 657,
+     "Nodule/Mass": 394,
+     "Pleural thickening": 780,
+     "Pneumothorax": 26
+    }
+   },
+   "ext": {
+    "images": 3578,
+    "without_findings": 661,
+    "boxes": {
+     "Atelectasis": 340,
+     "Calcification": 348,
+     "Cardiomegaly": 293,
+     "Consolidation": 2563,
+     "Effusion": 2112,
+     "Fibrosis": 739,
+     "Nodule/Mass": 1443,
+     "Pleural thickening": 631,
+     "Pneumothorax": 211
+    }
+   }
+  },
+  "excluded_only_unshared_findings": 246,
+  "conversion_errors": [],
+  "missing_external": 0,
+  "domain_sizes": [
+   1659,
+   1012,
+   1684
+  ],
+  "external_nearest_domain": [
+   977,
+   1655,
+   946
+  ]
+ },
+ "stats": {
+  "test": {
+   "models": {
+    "edge_erm": {
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "map50_mean": 0.23900756119400113,
+     "map50_sd": 0.007334519057518864,
+     "map50_ci": [
+      0.22456176389163904,
+      0.26373904035123963
+     ],
+     "map5095_mean": 0.11330078588263343
+    },
+    "edge_adal": {
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "map50_mean": 0.2331897903536929,
+     "map50_sd": 0.0091845923647801,
+     "map50_ci": [
+      0.21617469570612619,
+      0.2568283113285393
+     ],
+     "map5095_mean": 0.10864337576380484
+    },
+    "v8n_erm": {
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "map50_mean": 0.27410350895651364,
+     "map50_sd": 0.015783210841846255,
+     "map50_ci": [
+      0.255028500984408,
+      0.3053181532223781
+     ],
+     "map5095_mean": 0.1251501644130624
+    },
+    "v8n_adal": {
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "map50_mean": 0.2791750188381584,
+     "map50_sd": 0.008492876255914331,
+     "map50_ci": [
+      0.26155829285805177,
+      0.30704310163112747
+     ],
+     "map5095_mean": 0.1282170385067344
+    },
+    "edge_style": {
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "map50_mean": 0.2233420900821974,
+     "map50_sd": 0.00885084318713164,
+     "map50_ci": [
+      0.20815205909994983,
+      0.24752712910737407
+     ],
+     "map5095_mean": 0.1050106346023365
+    },
+    "v8n_scratch": {
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "map50_mean": 0.2401097854180776,
+     "map50_sd": 0.01052957159860273,
+     "map50_ci": [
+      0.22536905342069824,
+      0.26520226490328647
+     ],
+     "map5095_mean": 0.11113060083841676
+    },
+    "v11n_erm": {
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "map50_mean": 0.2894799228838258,
+     "map50_sd": 0.0011146963603651556,
+     "map50_ci": [
+      0.2729267019971853,
+      0.31684274916042926
+     ],
+     "map5095_mean": 0.13369905347697794
+    }
+   },
+   "contrasts": [
+    {
+     "a": "edge_adal",
+     "b": "edge_erm",
+     "diff": -0.0058177708403082395,
+     "ci": [
+      -0.026675267211503373,
+      0.011560893230615987
+     ],
+     "p": 0.49075462268865566,
+     "p_holm": 1
+    },
+    {
+     "a": "v8n_adal",
+     "b": "v8n_erm",
+     "diff": 0.005071509881644731,
+     "ci": [
+      -0.010763462408403578,
+      0.021755458451915996
+     ],
+     "p": 0.47276361819090457,
+     "p_holm": 1
+    },
+    {
+     "a": "edge_style",
+     "b": "edge_erm",
+     "diff": -0.01566547111180372,
+     "ci": [
+      -0.03676730360358424,
+      0.0033913093885957375
+     ],
+     "p": 0.12093953023488256,
+     "p_holm": 0.48375812093953025
+    },
+    {
+     "a": "edge_erm",
+     "b": "v8n_scratch",
+     "diff": -0.0011022242240764646,
+     "ci": [
+      -0.020948975300746592,
+      0.01960700221695863
+     ],
+     "p": 0.8265867066466767,
+     "p_holm": 1
+    }
+   ]
+  },
+  "ext": {
+   "models": {
+    "edge_erm": {
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "map50_mean": 0.07211644404736539,
+     "map50_sd": 0.005202440416305272,
+     "map50_ci": [
+      0.06586260251248761,
+      0.08105425258721516
+     ],
+     "map5095_mean": 0.02791469126005422
+    },
+    "edge_adal": {
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "map50_mean": 0.06877068747265433,
+     "map50_sd": 0.004874502988591796,
+     "map50_ci": [
+      0.0627124638955286,
+      0.07686910677717944
+     ],
+     "map5095_mean": 0.027982540414032697
+    },
+    "v8n_erm": {
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "map50_mean": 0.08075221391877234,
+     "map50_sd": 0.009759651916395724,
+     "map50_ci": [
+      0.07043827610671144,
+      0.09319057276716232
+     ],
+     "map5095_mean": 0.03271359264907752
+    },
+    "v8n_adal": {
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "map50_mean": 0.08156011091028649,
+     "map50_sd": 0.003707761827605266,
+     "map50_ci": [
+      0.07572199489393124,
+      0.09074196406635808
+     ],
+     "map5095_mean": 0.03279964053077583
+    },
+    "edge_style": {
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "map50_mean": 0.07639342690492383,
+     "map50_sd": 0.003391671510026178,
+     "map50_ci": [
+      0.0700595047671123,
+      0.08424084267665591
+     ],
+     "map5095_mean": 0.03129103802560685
+    },
+    "v8n_scratch": {
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "map50_mean": 0.07271805899284954,
+     "map50_sd": 0.005651924113429298,
+     "map50_ci": [
+      0.0655506407485762,
+      0.08225172367476084
+     ],
+     "map5095_mean": 0.02875854903728985
+    },
+    "v11n_erm": {
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "map50_mean": 0.07526487979002477,
+     "map50_sd": 0.0035742402720285345,
+     "map50_ci": [
+      0.07023400240799592,
+      0.08388632835330173
+     ],
+     "map5095_mean": 0.030773124327286117
+    }
+   },
+   "contrasts": [
+    {
+     "a": "edge_adal",
+     "b": "edge_erm",
+     "diff": -0.003345756574711062,
+     "ci": [
+      -0.013144475038386894,
+      0.00441195878739875
+     ],
+     "p": 0.4427786106946527,
+     "p_holm": 1
+    },
+    {
+     "a": "v8n_adal",
+     "b": "v8n_erm",
+     "diff": 0.000807896991514151,
+     "ci": [
+      -0.011406101900736824,
+      0.013827878737657914
+     ],
+     "p": 0.8305847076461769,
+     "p_holm": 1
+    },
+    {
+     "a": "edge_style",
+     "b": "edge_erm",
+     "diff": 0.0042769828575584395,
+     "ci": [
+      -0.002287551123153359,
+      0.009872096139210916
+     ],
+     "p": 0.2028985507246377,
+     "p_holm": 0.8115942028985508
+    },
+    {
+     "a": "edge_erm",
+     "b": "v8n_scratch",
+     "diff": -0.0006016149454841496,
+     "ci": [
+      -0.005132414708156378,
+      0.0037769574831812962
+     ],
+     "p": 0.8115942028985508,
+     "p_holm": 1
+    }
+   ]
+  }
+ },
+ "per_run": {
+  "edge_adal_s0": {
+   "config": "edge_adal",
+   "seed": 0,
+   "best_epoch": null,
+   "minutes": 43.08016503651937,
+   "test": {
+    "map50": 0.2411917143323812,
+    "map5095": 0.11239251964205081,
+    "ap50": {
+     "Atelectasis": 0.1997,
+     "Calcification": 0.01585,
+     "Cardiomegaly": 0.91397,
+     "Consolidation": 0.27141,
+     "Effusion": 0.34861,
+     "Fibrosis": 0.17699,
+     "Nodule/Mass": 0.10968,
+     "Pleural thickening": 0.08921,
+     "Pneumothorax": 0.0453
+    },
+    "sens_at_fppi": {
+     "0.25": 0.21270903010033446,
+     "0.5": 0.2555183946488294,
+     "1": 0.30702341137123745
+    }
+   },
+   "ext": {
+    "map50": 0.06371552531976554,
+    "map5095": 0.02585273065903482,
+    "ap50": {
+     "Atelectasis": 0.00248,
+     "Calcification": 0.00067,
+     "Cardiomegaly": 0.32908,
+     "Consolidation": 0.04576,
+     "Effusion": 0.10516,
+     "Fibrosis": 0.02131,
+     "Nodule/Mass": 0.06211,
+     "Pleural thickening": 0.00584,
+     "Pneumothorax": 0.00102
+    },
+    "sens_at_fppi": {
+     "0.25": 0.0423963133640553,
+     "0.5": 0.06048387096774194,
+     "1": 0.08525345622119816
+    }
+   }
+  },
+  "edge_adal_s1": {
+   "config": "edge_adal",
+   "seed": 1,
+   "best_epoch": null,
+   "minutes": 45.2154037475586,
+   "test": {
+    "map50": 0.23521656810546615,
+    "map5095": 0.11032026065212808,
+    "ap50": {
+     "Atelectasis": 0.12837,
+     "Calcification": 0.04506,
+     "Cardiomegaly": 0.91918,
+     "Consolidation": 0.22938,
+     "Effusion": 0.33666,
+     "Fibrosis": 0.19621,
+     "Nodule/Mass": 0.12826,
+     "Pleural thickening": 0.10605,
+     "Pneumothorax": 0.02779
+    },
+    "sens_at_fppi": {
+     "0.25": 0.21605351170568562,
+     "0.5": 0.26153846153846155,
+     "1": 0.3083612040133779
+    }
+   },
+   "ext": {
+    "map50": 0.06915472449968176,
+    "map5095": 0.02770764563180676,
+    "ap50": {
+     "Atelectasis": 0.00161,
+     "Calcification": 0.00193,
+     "Cardiomegaly": 0.3783,
+     "Consolidation": 0.03608,
+     "Effusion": 0.08894,
+     "Fibrosis": 0.02577,
+     "Nodule/Mass": 0.06971,
+     "Pleural thickening": 0.0075,
+     "Pneumothorax": 0.01254
+    },
+    "sens_at_fppi": {
+     "0.25": 0.038824884792626725,
+     "0.5": 0.05587557603686636,
+     "1": 0.08064516129032258
+    }
+   }
+  },
+  "edge_adal_s2": {
+   "config": "edge_adal",
+   "seed": 2,
+   "best_epoch": null,
+   "minutes": 45.220537543296814,
+   "test": {
+    "map50": 0.22316108862323128,
+    "map5095": 0.10321734699723562,
+    "ap50": {
+     "Atelectasis": 0.13622,
+     "Calcification": 0.03462,
+     "Cardiomegaly": 0.91516,
+     "Consolidation": 0.17172,
+     "Effusion": 0.37797,
+     "Fibrosis": 0.13822,
+     "Nodule/Mass": 0.12248,
+     "Pleural thickening": 0.09582,
+     "Pneumothorax": 0.01624
+    },
+    "sens_at_fppi": {
+     "0.25": 0.205685618729097,
+     "0.5": 0.25317725752508363,
+     "1": 0.3016722408026756
+    }
+   },
+   "ext": {
+    "map50": 0.0734418125985157,
+    "map5095": 0.03038724495125652,
+    "ap50": {
+     "Atelectasis": 0.00276,
+     "Calcification": 0.00053,
+     "Cardiomegaly": 0.40234,
+     "Consolidation": 0.04803,
+     "Effusion": 0.09501,
+     "Fibrosis": 0.03268,
+     "Nodule/Mass": 0.06951,
+     "Pleural thickening": 0.00586,
+     "Pneumothorax": 0.00425
+    },
+    "sens_at_fppi": {
+     "0.25": 0.04585253456221198,
+     "0.5": 0.06175115207373272,
+     "1": 0.08433179723502304
+    }
+   }
+  },
+  "edge_erm_s0": {
+   "config": "edge_erm",
+   "seed": 0,
+   "best_epoch": null,
+   "minutes": 41.38029573361079,
+   "test": {
+    "map50": 0.2376846061851161,
+    "map5095": 0.11372994276696538,
+    "ap50": {
+     "Atelectasis": 0.11577,
+     "Calcification": 0.04044,
+     "Cardiomegaly": 0.91986,
+     "Consolidation": 0.25272,
+     "Effusion": 0.36635,
+     "Fibrosis": 0.18438,
+     "Nodule/Mass": 0.1418,
+     "Pleural thickening": 0.09819,
+     "Pneumothorax": 0.01966
+    },
+    "sens_at_fppi": {
+     "0.25": 0.2197324414715719,
+     "0.5": 0.2608695652173913,
+     "1": 0.311371237458194
+    }
+   },
+   "ext": {
+    "map50": 0.07731397317123376,
+    "map5095": 0.029755955208818918,
+    "ap50": {
+     "Atelectasis": 0.00169,
+     "Calcification": 0.00078,
+     "Cardiomegaly": 0.41045,
+     "Consolidation": 0.07964,
+     "Effusion": 0.09664,
+     "Fibrosis": 0.01867,
+     "Nodule/Mass": 0.07187,
+     "Pleural thickening": 0.01231,
+     "Pneumothorax": 0.00378
+    },
+    "sens_at_fppi": {
+     "0.25": 0.04723502304147465,
+     "0.5": 0.0717741935483871,
+     "1": 0.09919354838709678
+    }
+   }
+  },
+  "edge_erm_s1": {
+   "config": "edge_erm",
+   "seed": 1,
+   "best_epoch": null,
+   "minutes": 41.65248859326045,
+   "test": {
+    "map50": 0.2324245571891528,
+    "map5095": 0.10939902969574512,
+    "ap50": {
+     "Atelectasis": 0.16917,
+     "Calcification": 0.02482,
+     "Cardiomegaly": 0.91968,
+     "Consolidation": 0.20705,
+     "Effusion": 0.35557,
+     "Fibrosis": 0.18527,
+     "Nodule/Mass": 0.10524,
+     "Pleural thickening": 0.0976,
+     "Pneumothorax": 0.02742
+    },
+    "sens_at_fppi": {
+     "0.25": 0.22374581939799332,
+     "0.5": 0.2602006688963211,
+     "1": 0.3063545150501672
+    }
+   },
+   "ext": {
+    "map50": 0.0669091062086932,
+    "map5095": 0.026186219998934245,
+    "ap50": {
+     "Atelectasis": 0.00443,
+     "Calcification": 0.00013,
+     "Cardiomegaly": 0.34264,
+     "Consolidation": 0.05891,
+     "Effusion": 0.09421,
+     "Fibrosis": 0.02752,
+     "Nodule/Mass": 0.05289,
+     "Pleural thickening": 0.00885,
+     "Pneumothorax": 0.01261
+    },
+    "sens_at_fppi": {
+     "0.25": 0.04435483870967742,
+     "0.5": 0.06105990783410138,
+     "1": 0.0846774193548387
+    }
+   }
+  },
+  "edge_erm_s2": {
+   "config": "edge_erm",
+   "seed": 2,
+   "best_epoch": null,
+   "minutes": 40.9531001051267,
+   "test": {
+    "map50": 0.2469135202077345,
+    "map5095": 0.11677338518518975,
+    "ap50": {
+     "Atelectasis": 0.22915,
+     "Calcification": 0.02377,
+     "Cardiomegaly": 0.90481,
+     "Consolidation": 0.22275,
+     "Effusion": 0.38751,
+     "Fibrosis": 0.16149,
+     "Nodule/Mass": 0.12103,
+     "Pleural thickening": 0.1277,
+     "Pneumothorax": 0.04401
+    },
+    "sens_at_fppi": {
+     "0.25": 0.2193979933110368,
+     "0.5": 0.25953177257525084,
+     "1": 0.3120401337792642
+    }
+   },
+   "ext": {
+    "map50": 0.07212625276216922,
+    "map5095": 0.027801898572409507,
+    "ap50": {
+     "Atelectasis": 0.0015,
+     "Calcification": 0.00088,
+     "Cardiomegaly": 0.39757,
+     "Consolidation": 0.04975,
+     "Effusion": 0.10666,
+     "Fibrosis": 0.015,
+     "Nodule/Mass": 0.05969,
+     "Pleural thickening": 0.01283,
+     "Pneumothorax": 0.00526
+    },
+    "sens_at_fppi": {
+     "0.25": 0.04331797235023042,
+     "0.5": 0.06267281105990784,
+     "1": 0.08894009216589861
+    }
+   }
+  },
+  "edge_style_s0": {
+   "config": "edge_style",
+   "seed": 0,
+   "best_epoch": null,
+   "minutes": 44.10682082573573,
+   "test": {
+    "map50": 0.22902347757024608,
+    "map5095": 0.1063895790803276,
+    "ap50": {
+     "Atelectasis": 0.16891,
+     "Calcification": 0.01343,
+     "Cardiomegaly": 0.89782,
+     "Consolidation": 0.24138,
+     "Effusion": 0.32323,
+     "Fibrosis": 0.1705,
+     "Nodule/Mass": 0.13293,
+     "Pleural thickening": 0.09286,
+     "Pneumothorax": 0.02014
+    },
+    "sens_at_fppi": {
+     "0.25": 0.21839464882943144,
+     "0.5": 0.25785953177257526,
+     "1": 0.30267558528428096
+    }
+   },
+   "ext": {
+    "map50": 0.07646570935874539,
+    "map5095": 0.03062007493726104,
+    "ap50": {
+     "Atelectasis": 0.00183,
+     "Calcification": 0.0002,
+     "Cardiomegaly": 0.44027,
+     "Consolidation": 0.05193,
+     "Effusion": 0.09245,
+     "Fibrosis": 0.0146,
+     "Nodule/Mass": 0.07216,
+     "Pleural thickening": 0.00862,
+     "Pneumothorax": 0.00614
+    },
+    "sens_at_fppi": {
+     "0.25": 0.04504608294930876,
+     "0.5": 0.06405529953917051,
+     "1": 0.08824884792626728
+    }
+   }
+  },
+  "edge_style_s1": {
+   "config": "edge_style",
+   "seed": 1,
+   "best_epoch": null,
+   "minutes": 43.84981258710226,
+   "test": {
+    "map50": 0.22785862423196412,
+    "map5095": 0.1040705826447321,
+    "ap50": {
+     "Atelectasis": 0.13997,
+     "Calcification": 0.03586,
+     "Cardiomegaly": 0.90383,
+     "Consolidation": 0.22739,
+     "Effusion": 0.36388,
+     "Fibrosis": 0.13444,
+     "Nodule/Mass": 0.12157,
+     "Pleural thickening": 0.08629,
+     "Pneumothorax": 0.03749
+    },
+    "sens_at_fppi": {
+     "0.25": 0.21137123745819397,
+     "0.5": 0.2491638795986622,
+     "1": 0.3
+    }
+   },
+   "ext": {
+    "map50": 0.07296619189177306,
+    "map5095": 0.03009299365788597,
+    "ap50": {
+     "Atelectasis": 0.00178,
+     "Calcification": 9e-05,
+     "Cardiomegaly": 0.43065,
+     "Consolidation": 0.03568,
+     "Effusion": 0.10441,
+     "Fibrosis": 0.01268,
+     "Nodule/Mass": 0.06337,
+     "Pleural thickening": 0.00496,
+     "Pneumothorax": 0.00307
+    },
+    "sens_at_fppi": {
+     "0.25": 0.04205069124423963,
+     "0.5": 0.06117511520737327,
+     "1": 0.0868663594470046
+    }
+   }
+  },
+  "edge_style_s2": {
+   "config": "edge_style",
+   "seed": 2,
+   "best_epoch": null,
+   "minutes": 43.47978944381078,
+   "test": {
+    "map50": 0.21314416844438197,
+    "map5095": 0.10457174208194982,
+    "ap50": {
+     "Atelectasis": 0.11241,
+     "Calcification": 0.01316,
+     "Cardiomegaly": 0.90644,
+     "Consolidation": 0.24351,
+     "Effusion": 0.32823,
+     "Fibrosis": 0.13069,
+     "Nodule/Mass": 0.10278,
+     "Pleural thickening": 0.06667,
+     "Pneumothorax": 0.01441
+    },
+    "sens_at_fppi": {
+     "0.25": 0.21036789297658862,
+     "0.5": 0.24013377926421406,
+     "1": 0.27391304347826084
+    }
+   },
+   "ext": {
+    "map50": 0.07974837946425302,
+    "map5095": 0.03316004548167354,
+    "ap50": {
+     "Atelectasis": 0.00202,
+     "Calcification": 2e-05,
+     "Cardiomegaly": 0.44215,
+     "Consolidation": 0.07791,
+     "Effusion": 0.08136,
+     "Fibrosis": 0.0179,
+     "Nodule/Mass": 0.06768,
+     "Pleural thickening": 0.01274,
+     "Pneumothorax": 0.01596
+    },
+    "sens_at_fppi": {
+     "0.25": 0.03894009216589862,
+     "0.5": 0.055299539170506916,
+     "1": 0.07972350230414746
+    }
+   }
+  },
+  "v11n_erm_s0": {
+   "config": "v11n_erm",
+   "seed": 0,
+   "best_epoch": null,
+   "minutes": 40.360755447546644,
+   "test": {
+    "map50": 0.2881987299813564,
+    "map5095": 0.12936500017162594,
+    "ap50": {
+     "Atelectasis": 0.26762,
+     "Calcification": 0.05114,
+     "Cardiomegaly": 0.9344,
+     "Consolidation": 0.25116,
+     "Effusion": 0.38654,
+     "Fibrosis": 0.24782,
+     "Nodule/Mass": 0.21901,
+     "Pleural thickening": 0.18063,
+     "Pneumothorax": 0.05545
+    },
+    "sens_at_fppi": {
+     "0.25": 0.23612040133779263,
+     "0.5": 0.282943143812709,
+     "1": 0.3568561872909699
+    }
+   },
+   "ext": {
+    "map50": 0.07800605101805619,
+    "map5095": 0.03072958727381477,
+    "ap50": {
+     "Atelectasis": 0.0032,
+     "Calcification": 0.0026,
+     "Cardiomegaly": 0.37296,
+     "Consolidation": 0.04226,
+     "Effusion": 0.08888,
+     "Fibrosis": 0.02362,
+     "Nodule/Mass": 0.13595,
+     "Pleural thickening": 0.02883,
+     "Pneumothorax": 0.00376
+    },
+    "sens_at_fppi": {
+     "0.25": 0.048732718894009215,
+     "0.5": 0.06970046082949309,
+     "1": 0.09320276497695852
+    }
+   }
+  },
+  "v11n_erm_s1": {
+   "config": "v11n_erm",
+   "seed": 1,
+   "best_epoch": null,
+   "minutes": 42.327875824769336,
+   "test": {
+    "map50": 0.29022755454332355,
+    "map5095": 0.13536450387358404,
+    "ap50": {
+     "Atelectasis": 0.24562,
+     "Calcification": 0.0716,
+     "Cardiomegaly": 0.91557,
+     "Consolidation": 0.21725,
+     "Effusion": 0.40556,
+     "Fibrosis": 0.24724,
+     "Nodule/Mass": 0.21724,
+     "Pleural thickening": 0.18393,
+     "Pneumothorax": 0.10805
+    },
+    "sens_at_fppi": {
+     "0.25": 0.237123745819398,
+     "0.5": 0.29698996655518395,
+     "1": 0.3622073578595318
+    }
+   },
+   "ext": {
+    "map50": 0.07656631190539451,
+    "map5095": 0.0321166630141898,
+    "ap50": {
+     "Atelectasis": 0.00346,
+     "Calcification": 0.00227,
+     "Cardiomegaly": 0.3405,
+     "Consolidation": 0.04869,
+     "Effusion": 0.11656,
+     "Fibrosis": 0.02144,
+     "Nodule/Mass": 0.11842,
+     "Pleural thickening": 0.01803,
+     "Pneumothorax": 0.01972
+    },
+    "sens_at_fppi": {
+     "0.25": 0.047465437788018434,
+     "0.5": 0.07292626728110599,
+     "1": 0.10195852534562212
+    }
+   }
+  },
+  "v11n_erm_s2": {
+   "config": "v11n_erm",
+   "seed": 2,
+   "best_epoch": null,
+   "minutes": 34.16109569072724,
+   "test": {
+    "map50": 0.2900134841267974,
+    "map5095": 0.13636765638572376,
+    "ap50": {
+     "Atelectasis": 0.20448,
+     "Calcification": 0.08892,
+     "Cardiomegaly": 0.92165,
+     "Consolidation": 0.27458,
+     "Effusion": 0.35727,
+     "Fibrosis": 0.23557,
+     "Nodule/Mass": 0.23562,
+     "Pleural thickening": 0.19266,
+     "Pneumothorax": 0.09937
+    },
+    "sens_at_fppi": {
+     "0.25": 0.2528428093645485,
+     "0.5": 0.3063545150501672,
+     "1": 0.36822742474916387
+    }
+   },
+   "ext": {
+    "map50": 0.07122227644662361,
+    "map5095": 0.029473122693853788,
+    "ap50": {
+     "Atelectasis": 0.00355,
+     "Calcification": 0.00163,
+     "Cardiomegaly": 0.35643,
+     "Consolidation": 0.03757,
+     "Effusion": 0.08691,
+     "Fibrosis": 0.02267,
+     "Nodule/Mass": 0.09723,
+     "Pleural thickening": 0.01889,
+     "Pneumothorax": 0.01612
+    },
+    "sens_at_fppi": {
+     "0.25": 0.04850230414746544,
+     "0.5": 0.06912442396313365,
+     "1": 0.09078341013824885
+    }
+   }
+  },
+  "v8n_adal_s0": {
+   "config": "v8n_adal",
+   "seed": 0,
+   "best_epoch": null,
+   "minutes": 40.05726415713628,
+   "test": {
+    "map50": 0.2722997365754618,
+    "map5095": 0.1265458519551442,
+    "ap50": {
+     "Atelectasis": 0.16642,
+     "Calcification": 0.07998,
+     "Cardiomegaly": 0.90229,
+     "Consolidation": 0.27708,
+     "Effusion": 0.34143,
+     "Fibrosis": 0.23518,
+     "Nodule/Mass": 0.19638,
+     "Pleural thickening": 0.15952,
+     "Pneumothorax": 0.09243
+    },
+    "sens_at_fppi": {
+     "0.25": 0.23444816053511705,
+     "0.5": 0.30301003344481603,
+     "1": 0.36187290969899666
+    }
+   },
+   "ext": {
+    "map50": 0.0840443159415687,
+    "map5095": 0.03305520690015085,
+    "ap50": {
+     "Atelectasis": 0.00277,
+     "Calcification": 0.00675,
+     "Cardiomegaly": 0.46265,
+     "Consolidation": 0.03507,
+     "Effusion": 0.09241,
+     "Fibrosis": 0.02555,
+     "Nodule/Mass": 0.10673,
+     "Pleural thickening": 0.01925,
+     "Pneumothorax": 0.00522
+    },
+    "sens_at_fppi": {
+     "0.25": 0.047004608294930875,
+     "0.5": 0.06555299539170507,
+     "1": 0.09366359447004609
+    }
+   }
+  },
+  "v8n_adal_s1": {
+   "config": "v8n_adal",
+   "seed": 1,
+   "best_epoch": null,
+   "minutes": 37.65858215093613,
+   "test": {
+    "map50": 0.2886687987934159,
+    "map5095": 0.1292587261213035,
+    "ap50": {
+     "Atelectasis": 0.21197,
+     "Calcification": 0.09561,
+     "Cardiomegaly": 0.91656,
+     "Consolidation": 0.27184,
+     "Effusion": 0.35976,
+     "Fibrosis": 0.24341,
+     "Nodule/Mass": 0.20733,
+     "Pleural thickening": 0.18349,
+     "Pneumothorax": 0.10805
+    },
+    "sens_at_fppi": {
+     "0.25": 0.24414715719063546,
+     "0.5": 0.3073578595317726,
+     "1": 0.3642140468227425
+    }
+   },
+   "ext": {
+    "map50": 0.08333778351742535,
+    "map5095": 0.03348863793139426,
+    "ap50": {
+     "Atelectasis": 0.00395,
+     "Calcification": 0.00448,
+     "Cardiomegaly": 0.40351,
+     "Consolidation": 0.07781,
+     "Effusion": 0.10347,
+     "Fibrosis": 0.02662,
+     "Nodule/Mass": 0.10827,
+     "Pleural thickening": 0.0157,
+     "Pneumothorax": 0.00622
+    },
+    "sens_at_fppi": {
+     "0.25": 0.044815668202764974,
+     "0.5": 0.06797235023041474,
+     "1": 0.10080645161290322
+    }
+   }
+  },
+  "v8n_adal_s2": {
+   "config": "v8n_adal",
+   "seed": 2,
+   "best_epoch": null,
+   "minutes": 38.63786323865255,
+   "test": {
+    "map50": 0.27655652114559737,
+    "map5095": 0.1288465374437555,
+    "ap50": {
+     "Atelectasis": 0.19281,
+     "Calcification": 0.10693,
+     "Cardiomegaly": 0.88983,
+     "Consolidation": 0.28133,
+     "Effusion": 0.35568,
+     "Fibrosis": 0.2248,
+     "Nodule/Mass": 0.20406,
+     "Pleural thickening": 0.16704,
+     "Pneumothorax": 0.06652
+    },
+    "sens_at_fppi": {
+     "0.25": 0.23979933110367893,
+     "0.5": 0.2929765886287625,
+     "1": 0.35250836120401335
+    }
+   },
+   "ext": {
+    "map50": 0.0772982332718654,
+    "map5095": 0.03185507676078238,
+    "ap50": {
+     "Atelectasis": 0.0084,
+     "Calcification": 0.00648,
+     "Cardiomegaly": 0.35173,
+     "Consolidation": 0.05092,
+     "Effusion": 0.10154,
+     "Fibrosis": 0.02191,
+     "Nodule/Mass": 0.11658,
+     "Pleural thickening": 0.02897,
+     "Pneumothorax": 0.00916
+    },
+    "sens_at_fppi": {
+     "0.25": 0.0478110599078341,
+     "0.5": 0.07073732718894009,
+     "1": 0.09550691244239631
+    }
+   }
+  },
+  "v8n_erm_s0": {
+   "config": "v8n_erm",
+   "seed": 0,
+   "best_epoch": null,
+   "minutes": 37.35592536131541,
+   "test": {
+    "map50": 0.26240894224376615,
+    "map5095": 0.11672696880444566,
+    "ap50": {
+     "Atelectasis": 0.17179,
+     "Calcification": 0.04059,
+     "Cardiomegaly": 0.91237,
+     "Consolidation": 0.27162,
+     "Effusion": 0.36694,
+     "Fibrosis": 0.20427,
+     "Nodule/Mass": 0.19412,
+     "Pleural thickening": 0.09239,
+     "Pneumothorax": 0.1076
+    },
+    "sens_at_fppi": {
+     "0.25": 0.22107023411371238,
+     "0.5": 0.2688963210702341,
+     "1": 0.3214046822742475
+    }
+   },
+   "ext": {
+    "map50": 0.08423809256886618,
+    "map5095": 0.03277603844909872,
+    "ap50": {
+     "Atelectasis": 0.0008,
+     "Calcification": 0.00861,
+     "Cardiomegaly": 0.4452,
+     "Consolidation": 0.05073,
+     "Effusion": 0.12514,
+     "Fibrosis": 0.02237,
+     "Nodule/Mass": 0.09252,
+     "Pleural thickening": 0.00518,
+     "Pneumothorax": 0.0076
+    },
+    "sens_at_fppi": {
+     "0.25": 0.04158986175115208,
+     "0.5": 0.06059907834101382,
+     "1": 0.08675115207373271
+    }
+   }
+  },
+  "v8n_erm_s1": {
+   "config": "v8n_erm",
+   "seed": 1,
+   "best_epoch": null,
+   "minutes": 35.3196542541186,
+   "test": {
+    "map50": 0.29205606292237796,
+    "map5095": 0.13229712396652998,
+    "ap50": {
+     "Atelectasis": 0.20426,
+     "Calcification": 0.10385,
+     "Cardiomegaly": 0.90017,
+     "Consolidation": 0.26889,
+     "Effusion": 0.37203,
+     "Fibrosis": 0.23677,
+     "Nodule/Mass": 0.23048,
+     "Pleural thickening": 0.17999,
+     "Pneumothorax": 0.13207
+    },
+    "sens_at_fppi": {
+     "0.25": 0.2451505016722408,
+     "0.5": 0.3117056856187291,
+     "1": 0.3705685618729097
+    }
+   },
+   "ext": {
+    "map50": 0.06972825670467782,
+    "map5095": 0.027566049607396483,
+    "ap50": {
+     "Atelectasis": 0.00246,
+     "Calcification": 0.00207,
+     "Cardiomegaly": 0.32708,
+     "Consolidation": 0.03914,
+     "Effusion": 0.09015,
+     "Fibrosis": 0.0298,
+     "Nodule/Mass": 0.10023,
+     "Pleural thickening": 0.02737,
+     "Pneumothorax": 0.00924
+    },
+    "sens_at_fppi": {
+     "0.25": 0.04205069124423963,
+     "0.5": 0.06394009216589862,
+     "1": 0.08940092165898618
+    }
+   }
+  },
+  "v8n_erm_s2": {
+   "config": "v8n_erm",
+   "seed": 2,
+   "best_epoch": null,
+   "minutes": 36.80443421204885,
+   "test": {
+    "map50": 0.2678455217033967,
+    "map5095": 0.12642640046821157,
+    "ap50": {
+     "Atelectasis": 0.11892,
+     "Calcification": 0.04767,
+     "Cardiomegaly": 0.91693,
+     "Consolidation": 0.27384,
+     "Effusion": 0.33531,
+     "Fibrosis": 0.25191,
+     "Nodule/Mass": 0.2125,
+     "Pleural thickening": 0.14895,
+     "Pneumothorax": 0.10458
+    },
+    "sens_at_fppi": {
+     "0.25": 0.23411371237458195,
+     "0.5": 0.28729096989966557,
+     "1": 0.3521739130434783
+    }
+   },
+   "ext": {
+    "map50": 0.08829029248277304,
+    "map5095": 0.03779868989073736,
+    "ap50": {
+     "Atelectasis": 0.01234,
+     "Calcification": 0.00392,
+     "Cardiomegaly": 0.49531,
+     "Consolidation": 0.02686,
+     "Effusion": 0.09192,
+     "Fibrosis": 0.03485,
+     "Nodule/Mass": 0.10239,
+     "Pleural thickening": 0.02112,
+     "Pneumothorax": 0.00591
+    },
+    "sens_at_fppi": {
+     "0.25": 0.04423963133640553,
+     "0.5": 0.06463133640552995,
+     "1": 0.09193548387096774
+    }
+   }
+  },
+  "v8n_scratch_s0": {
+   "config": "v8n_scratch",
+   "seed": 0,
+   "best_epoch": null,
+   "minutes": 36.113421436150865,
+   "test": {
+    "map50": 0.24856176357452275,
+    "map5095": 0.11582469851281714,
+    "ap50": {
+     "Atelectasis": 0.17963,
+     "Calcification": 0.01544,
+     "Cardiomegaly": 0.91003,
+     "Consolidation": 0.28642,
+     "Effusion": 0.3616,
+     "Fibrosis": 0.18067,
+     "Nodule/Mass": 0.14594,
+     "Pleural thickening": 0.13921,
+     "Pneumothorax": 0.01811
+    },
+    "sens_at_fppi": {
+     "0.25": 0.22107023411371238,
+     "0.5": 0.2698996655518395,
+     "1": 0.3183946488294314
+    }
+   },
+   "ext": {
+    "map50": 0.0770916165510808,
+    "map5095": 0.03171659472691893,
+    "ap50": {
+     "Atelectasis": 0.00586,
+     "Calcification": 0.00058,
+     "Cardiomegaly": 0.40567,
+     "Consolidation": 0.0397,
+     "Effusion": 0.11799,
+     "Fibrosis": 0.02165,
+     "Nodule/Mass": 0.07592,
+     "Pleural thickening": 0.02518,
+     "Pneumothorax": 0.00128
+    },
+    "sens_at_fppi": {
+     "0.25": 0.049654377880184335,
+     "0.5": 0.06785714285714285,
+     "1": 0.0944700460829493
+    }
+   }
+  },
+  "v8n_scratch_s1": {
+   "config": "v8n_scratch",
+   "seed": 1,
+   "best_epoch": null,
+   "minutes": 35.97971996466319,
+   "test": {
+    "map50": 0.24345313759139936,
+    "map5095": 0.10962588014105283,
+    "ap50": {
+     "Atelectasis": 0.18644,
+     "Calcification": 0.03291,
+     "Cardiomegaly": 0.90375,
+     "Consolidation": 0.21503,
+     "Effusion": 0.338,
+     "Fibrosis": 0.19135,
+     "Nodule/Mass": 0.13068,
+     "Pleural thickening": 0.12053,
+     "Pneumothorax": 0.0724
+    },
+    "sens_at_fppi": {
+     "0.25": 0.2214046822742475,
+     "0.5": 0.2682274247491639,
+     "1": 0.320066889632107
+    }
+   },
+   "ext": {
+    "map50": 0.06633625436189554,
+    "map5095": 0.02536079345155445,
+    "ap50": {
+     "Atelectasis": 0.00287,
+     "Calcification": 0.01052,
+     "Cardiomegaly": 0.35548,
+     "Consolidation": 0.03819,
+     "Effusion": 0.08341,
+     "Fibrosis": 0.01872,
+     "Nodule/Mass": 0.07479,
+     "Pleural thickening": 0.00954,
+     "Pneumothorax": 0.00351
+    },
+    "sens_at_fppi": {
+     "0.25": 0.04009216589861751,
+     "0.5": 0.05898617511520737,
+     "1": 0.0814516129032258
+    }
+   }
+  },
+  "v8n_scratch_s2": {
+   "config": "v8n_scratch",
+   "seed": 2,
+   "best_epoch": null,
+   "minutes": 36.093574229876204,
+   "test": {
+    "map50": 0.2283144550883106,
+    "map5095": 0.10794122386138033,
+    "ap50": {
+     "Atelectasis": 0.07276,
+     "Calcification": 0.03532,
+     "Cardiomegaly": 0.90448,
+     "Consolidation": 0.20745,
+     "Effusion": 0.3422,
+     "Fibrosis": 0.20079,
+     "Nodule/Mass": 0.14878,
+     "Pleural thickening": 0.10503,
+     "Pneumothorax": 0.03801
+    },
+    "sens_at_fppi": {
+     "0.25": 0.21304347826086956,
+     "0.5": 0.26053511705685617,
+     "1": 0.31070234113712375
+    }
+   },
+   "ext": {
+    "map50": 0.07472630606557228,
+    "map5095": 0.02919825893339617,
+    "ap50": {
+     "Atelectasis": 0.00069,
+     "Calcification": 0.00098,
+     "Cardiomegaly": 0.42819,
+     "Consolidation": 0.02629,
+     "Effusion": 0.09763,
+     "Fibrosis": 0.02072,
+     "Nodule/Mass": 0.08709,
+     "Pleural thickening": 0.00918,
+     "Pneumothorax": 0.00177
+    },
+    "sens_at_fppi": {
+     "0.25": 0.04216589861751152,
+     "0.5": 0.06059907834101382,
+     "1": 0.08559907834101382
+    }
+   }
+  }
+ },
+ "deployment": {
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "cpu_count": 4,
+  "onnxruntime": "1.32.0",
+  "latency": [
+   {
+    "net": "edge",
+    "precision": "FP32",
+    "threads": 1,
+    "median_ms": 63.68446499982383,
+    "p95_ms": 67.2249533015929,
+    "size_mb": 4.605263,
+    "params_m": 1.128943,
+    "gflops": 4.6338816
+   },
+   {
+    "net": "edge",
+    "precision": "FP32",
+    "threads": 4,
+    "median_ms": 44.995575000939425,
+    "p95_ms": 51.56304129995987,
+    "size_mb": 4.605263,
+    "params_m": 1.128943,
+    "gflops": 4.6338816
+   },
+   {
+    "net": "edge",
+    "precision": "INT8",
+    "threads": 1,
+    "median_ms": 77.47415949961578,
+    "p95_ms": 82.2046708984999,
+    "size_mb": 1.648884,
+    "params_m": 1.128943,
+    "gflops": 4.6338816
+   },
+   {
+    "net": "edge",
+    "precision": "INT8",
+    "threads": 4,
+    "median_ms": 59.92966499979957,
+    "p95_ms": 63.46668850110291,
+    "size_mb": 1.648884,
+    "params_m": 1.128943,
+    "gflops": 4.6338816
+   },
+   {
+    "net": "yolo11n",
+    "precision": "FP32",
+    "threads": 1,
+    "median_ms": 87.54027599934489,
+    "p95_ms": 91.39451775099587,
+    "size_mb": 10.509878,
+    "params_m": 2.606827,
+    "gflops": 6.5778944
+   },
+   {
+    "net": "yolo11n",
+    "precision": "FP32",
+    "threads": 4,
+    "median_ms": 57.745351499761455,
+    "p95_ms": 61.841504650874406,
+    "size_mb": 10.509878,
+    "params_m": 2.606827,
+    "gflops": 6.5778944
+   },
+   {
+    "net": "yolo11n",
+    "precision": "INT8",
+    "threads": 1,
+    "median_ms": 86.2034464989847,
+    "p95_ms": 90.59094640069814,
+    "size_mb": 3.187313,
+    "params_m": 2.606827,
+    "gflops": 6.5778944
+   },
+   {
+    "net": "yolo11n",
+    "precision": "INT8",
+    "threads": 4,
+    "median_ms": 65.27525349883945,
+    "p95_ms": 70.22254104922467,
+    "size_mb": 3.187313,
+    "params_m": 2.606827,
+    "gflops": 6.5778944
+   },
+   {
+    "net": "yolov8n",
+    "precision": "FP32",
+    "threads": 1,
+    "median_ms": 100.23154800001066,
+    "p95_ms": 105.23245825133927,
+    "size_mb": 12.633378,
+    "params_m": 3.139947,
+    "gflops": 8.7596672
+   },
+   {
+    "net": "yolov8n",
+    "precision": "FP32",
+    "threads": 4,
+    "median_ms": 64.80248949992529,
+    "p95_ms": 70.23725695071334,
+    "size_mb": 12.633378,
+    "params_m": 3.139947,
+    "gflops": 8.7596672
+   },
+   {
+    "net": "yolov8n",
+    "precision": "INT8",
+    "threads": 1,
+    "median_ms": 90.44156050003949,
+    "p95_ms": 94.57704290216498,
+    "size_mb": 3.5727,
+    "params_m": 3.139947,
+    "gflops": 8.7596672
+   },
+   {
+    "net": "yolov8n",
+    "precision": "INT8",
+    "threads": 4,
+    "median_ms": 65.91533450045972,
+    "p95_ms": 71.10286390125111,
+    "size_mb": 3.5727,
+    "params_m": 3.139947,
+    "gflops": 8.7596672
+   }
+  ],
+  "int8": [
+   {
+    "run": "edge_adal_s0",
+    "config": "edge_adal",
+    "seed": 0,
+    "set": "test",
+    "fp32": 0.2411917143323812,
+    "int8": 0.12443909802733241
+   },
+   {
+    "run": "edge_adal_s0",
+    "config": "edge_adal",
+    "seed": 0,
+    "set": "ext",
+    "fp32": 0.06371552531976554,
+    "int8": 0.05815326861183359
+   },
+   {
+    "run": "edge_adal_s1",
+    "config": "edge_adal",
+    "seed": 1,
+    "set": "test",
+    "fp32": 0.23521656810546615,
+    "int8": 0.13835140774721658
+   },
+   {
+    "run": "edge_adal_s1",
+    "config": "edge_adal",
+    "seed": 1,
+    "set": "ext",
+    "fp32": 0.06915472449968176,
+    "int8": 0.06732369470440597
+   },
+   {
+    "run": "edge_adal_s2",
+    "config": "edge_adal",
+    "seed": 2,
+    "set": "test",
+    "fp32": 0.22316108862323128,
+    "int8": 0.20568426221705266
+   },
+   {
+    "run": "edge_adal_s2",
+    "config": "edge_adal",
+    "seed": 2,
+    "set": "ext",
+    "fp32": 0.0734418125985157,
+    "int8": 0.0682851148495855
+   },
+   {
+    "run": "edge_erm_s0",
+    "config": "edge_erm",
+    "seed": 0,
+    "set": "test",
+    "fp32": 0.2376846061851161,
+    "int8": 0.21762456054966656
+   },
+   {
+    "run": "edge_erm_s0",
+    "config": "edge_erm",
+    "seed": 0,
+    "set": "ext",
+    "fp32": 0.07731397317123376,
+    "int8": 0.07370154075827577
+   },
+   {
+    "run": "edge_erm_s1",
+    "config": "edge_erm",
+    "seed": 1,
+    "set": "test",
+    "fp32": 0.2324245571891528,
+    "int8": 0.20097772020393526
+   },
+   {
+    "run": "edge_erm_s1",
+    "config": "edge_erm",
+    "seed": 1,
+    "set": "ext",
+    "fp32": 0.0669091062086932,
+    "int8": 0.06123905525533134
+   },
+   {
+    "run": "edge_erm_s2",
+    "config": "edge_erm",
+    "seed": 2,
+    "set": "test",
+    "fp32": 0.2469135202077345,
+    "int8": 0.213559172426603
+   },
+   {
+    "run": "edge_erm_s2",
+    "config": "edge_erm",
+    "seed": 2,
+    "set": "ext",
+    "fp32": 0.07212625276216922,
+    "int8": 0.07234633894770238
+   }
+  ]
+ },
+ "environment": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "ultralytics": "8.4.262",
+  "onnxruntime": "1.32.0",
+  "sklearn": "1.6.1",
+  "gpus": [
+   "Tesla T4",
+   "Tesla T4"
+  ],
+  "hours": 8.584938695894348
+ }
+}

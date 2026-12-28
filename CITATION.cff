@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the associated article.
+title: Code for "Adversarial Alignment to Pseudo-Domains Does Not Improve External Performance of Lightweight Chest Radiograph Detectors"
+type: software
+license: AGPL-3.0
+authors:
+  - {family-names: Gondalia, given-names: Vivek}
+  - {family-names: Popat, given-names: Kalpesh}
+  - {family-names: Parekh, given-names: Disha}
